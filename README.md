@@ -1,0 +1,2 @@
+# Redmi-Note-13-Pro-5G-Adaptor-Kabel-USB-Tipe-C-Alat-Panduan-Memulai-Cepat-
+Layar AMOLED 6,67”Refresh rate: Hingga 120 HzKecerahan: Kecerahan1800 nitsKedalaman warna: 12 bitRasio kontras: 5.000.000:1Resolusi: 2712x1220, 446PPIGamut warna: DCI-P3 100%Corning® Gorilla® Glass Victus®Peredup PWM 1920 HzPenyesuaian kecerahan 16.000 tingkatproses 4 nmCPU: CPU octa-core, hingga 2,4 GHzGPU: Adreno GPU8+256 GBLPDDR4X + UFS 2.2
